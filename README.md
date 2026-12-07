@@ -81,9 +81,12 @@ csharp-study/
 │  ├─ c#进阶/                       # 练习脚手架
 │  │  ├─ Program.cs               # List<T> 基础用法
 │  │  └─ c#进阶.csproj
-│  └─ study_20261206/             # 项目 15：2026-12-06 学习
-│     ├─ Program.cs               # ArrayList 集合常用 API
-│     └─ study_20261206.csproj
+│  ├─ study_20261206/             # 项目 15：2026-12-06 学习
+│  │  ├─ Program.cs               # ArrayList 集合常用 API
+│  │  └─ study_20261206.csproj
+│  └─ study_20261207/             # 项目 16：2026-12-07 学习
+│     ├─ Program.cs               # Stack 栈 / Queue 队列
+│     └─ study_20261207.csproj
 ├─ .gitignore                     # 忽略 bin/ obj/ .vs/ 等构建产物
 └─ README.md
 ```
@@ -105,10 +108,10 @@ Hello, World!
 
 ```powershell
 cd "c#进阶"
-dotnet run --project study_20261206
+dotnet run --project study_20261207
 ```
 
-> 这个项目直接运行即可，**不需要任何输入**，会打印 `ArrayList` 各项常用 API 的演示结果（插入 / 删除 / 查找 / 改值 / Count 与 Capacity / for 与 foreach 遍历）。
+> 这个项目直接运行即可，**不需要任何输入**，会打印 `Stack`（后进先出）与 `Queue`（先进先出）的 `Push` / `Pop` / `Peek` / `Contains` / `Count` / `foreach` 遍历演示。
 
 想玩最新完成的飞行棋小项目：
 
@@ -166,6 +169,7 @@ dotnet run --project 小游戏实践
 | 2026-11-07 | `c#基础实践小项目` | **飞行棋小项目（进行中）**：把前面学的知识组装成完整程序——`ConsoleInit` 统一初始化控制台、`enum SceneType` + `while` + `switch` 构成的场景状态机、用 `ref` 参数在场景间切换状态、`Console.ReadKey(true).Key` 配合 `switch (ConsoleKey.W/S/J)` 做菜单选择。`GameScene` 与结束场景待补完 |
 | 2026-11-14 | `c#基础实践小项目` | **飞行棋小项目（完成）**：`Map` / `Grid` / `Player` / `Vector2` 四个结构体承载游戏数据；蛇形棋盘布局算法（80 格、坐标无重复）；骰子与炸弹 / 暂停 / 时空隧道（含互换位置）等格子效果；玩家与电脑回合制对局、重合显示、胜负判定。**至此 C# 基础阶段学完** |
 | 2026-12-06 | `study_20261206` | **集合入门（进阶篇开篇）**：`ArrayList`（本质是长度可变的 `object[]`，可混装任意类型）——`Add` / `Insert` / `AddRange` / `Remove`（按值）/ `RemoveAt`（按索引）/ `Clear`、索引器读写、`Contains` / `IndexOf` / `LastIndexOf`、`Count` 与 `Capacity` 的区别、`for` 与 `foreach` 两种遍历；对比 `List<T>` 泛型集合的基本用法 |
+| 2026-12-07 | `study_20261207` | **栈与队列**：`Stack` 后进先出（LIFO）——`Push` / `Pop`（取出并移除栈顶）/ `Peek`（只看不移除）/ `Contains` / `Clear` / `Count` / `foreach`；`Queue` 先进先出（FIFO）——`Enqueue` / `Dequeue`（取出并移除队头）/ `Peek` / `Contains` / `Clear` / `Count` / `foreach`。两者都是非泛型集合（存 `object`，有装箱开销），且都不支持直接修改中间元素 |
 
 > 注：`Program.cs` 里已经学过的小节用 `#region` 分段、以注释保留，方便日后回看当时的理解。
 
