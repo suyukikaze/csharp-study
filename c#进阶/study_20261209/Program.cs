@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Collections;
 
 namespace study_20261209
 {
-    class Pregram
+    class Program
     {
         static void Main(String[] args)
         {
@@ -53,7 +53,9 @@ namespace study_20261209
             }
 
             //改
-            //Hashtable没有提供直接修改键值对的方法，如果需要修改某个键对应的值，通常需要先删除该键值对，然后再添加一个新的键值对。
+            //修改值：直接用索引器 ht[已存在的键] = 新值 即可
+            //注意：ht[不存在的键] = 值 会自动新增一对，不会报错（这点和 Dictionary 不同）
+            //修改键：键本身不能改，想换键只能先 Remove 旧键，再 Add 新键
             hashtable[1] = 100.5f;
             Console.WriteLine(hashtable[1]);
 
