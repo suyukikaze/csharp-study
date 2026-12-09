@@ -84,9 +84,12 @@ csharp-study/
 │  ├─ study_20261206/             # 项目 15：2026-12-06 学习
 │  │  ├─ Program.cs               # ArrayList 集合常用 API
 │  │  └─ study_20261206.csproj
-│  └─ study_20261207/             # 项目 16：2026-12-07 学习
-│     ├─ Program.cs               # Stack 栈 / Queue 队列
-│     └─ study_20261207.csproj
+│  ├─ study_20261207/             # 项目 16：2026-12-07 学习
+│  │  ├─ Program.cs               # Stack 栈 / Queue 队列
+│  │  └─ study_20261207.csproj
+│  └─ study_20261209/             # 项目 17：2026-12-09 学习
+│     ├─ Program.cs               # Hashtable 哈希表（键值对）
+│     └─ study_20261209.csproj
 ├─ .gitignore                     # 忽略 bin/ obj/ .vs/ 等构建产物
 └─ README.md
 ```
@@ -108,10 +111,12 @@ Hello, World!
 
 ```powershell
 cd "c#进阶"
-dotnet run --project study_20261207
+dotnet run --project study_20261209
 ```
 
-> 这个项目直接运行即可，**不需要任何输入**，会打印 `Stack`（后进先出）与 `Queue`（先进先出）的 `Push` / `Pop` / `Peek` / `Contains` / `Count` / `foreach` 遍历演示。
+> 这个项目直接运行即可，**不需要任何输入**，会打印 `Hashtable` 的增删改查，以及 4 种遍历方式（`Keys` / `Values` / `DictionaryEntry` / `IDictionaryEnumerator`）。
+
+> 注意：`Hashtable` 的遍历顺序是**不确定**的（按哈希桶排列），每次运行顺序可能不同，这是正常现象。
 
 想玩最新完成的飞行棋小项目：
 
@@ -170,6 +175,7 @@ dotnet run --project 小游戏实践
 | 2026-11-14 | `c#基础实践小项目` | **飞行棋小项目（完成）**：`Map` / `Grid` / `Player` / `Vector2` 四个结构体承载游戏数据；蛇形棋盘布局算法（80 格、坐标无重复）；骰子与炸弹 / 暂停 / 时空隧道（含互换位置）等格子效果；玩家与电脑回合制对局、重合显示、胜负判定。**至此 C# 基础阶段学完** |
 | 2026-12-06 | `study_20261206` | **集合入门（进阶篇开篇）**：`ArrayList`（本质是长度可变的 `object[]`，可混装任意类型）——`Add` / `Insert` / `AddRange` / `Remove`（按值）/ `RemoveAt`（按索引）/ `Clear`、索引器读写、`Contains` / `IndexOf` / `LastIndexOf`、`Count` 与 `Capacity` 的区别、`for` 与 `foreach` 两种遍历；对比 `List<T>` 泛型集合的基本用法 |
 | 2026-12-07 | `study_20261207` | **栈与队列**：`Stack` 后进先出（LIFO）——`Push` / `Pop`（取出并移除栈顶）/ `Peek`（只看不移除）/ `Contains` / `Clear` / `Count` / `foreach`；`Queue` 先进先出（FIFO）——`Enqueue` / `Dequeue`（取出并移除队头）/ `Peek` / `Contains` / `Clear` / `Count` / `foreach`。两者都是非泛型集合（存 `object`，有装箱开销），且都不支持直接修改中间元素 |
+| 2026-12-09 | `study_20261209` | **哈希表 `Hashtable`**：键值对结构，靠 key 访问 value——`Add`（键不能重复、值可重复）/ `Remove`（只能按键删）/ `Clear`、索引器 `ht[key]` 读写（key 存在即改值，不存在则新增）、`Contains` / `ContainsKey` / `ContainsValue`、`Count`；4 种遍历方式：`Keys`、`Values`、`DictionaryEntry`、`IDictionaryEnumerator`（`MoveNext` / `Key` / `Value`）。遍历顺序不确定（哈希桶序） |
 
 > 注：`Program.cs` 里已经学过的小节用 `#region` 分段、以注释保留，方便日后回看当时的理解。
 
