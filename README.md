@@ -179,7 +179,7 @@ dotnet run --project 小游戏实践
 | 2026-12-06 | `study_20261206` | **集合入门（进阶篇开篇）**：`ArrayList`（本质是长度可变的 `object[]`，可混装任意类型）——`Add` / `Insert` / `AddRange` / `Remove`（按值）/ `RemoveAt`（按索引）/ `Clear`、索引器读写、`Contains` / `IndexOf` / `LastIndexOf`、`Count` 与 `Capacity` 的区别、`for` 与 `foreach` 两种遍历；对比 `List<T>` 泛型集合的基本用法 |
 | 2026-12-07 | `study_20261207` | **栈与队列**：`Stack` 后进先出（LIFO）——`Push` / `Pop`（取出并移除栈顶）/ `Peek`（只看不移除）/ `Contains` / `Clear` / `Count` / `foreach`；`Queue` 先进先出（FIFO）——`Enqueue` / `Dequeue`（取出并移除队头）/ `Peek` / `Contains` / `Clear` / `Count` / `foreach`。两者都是非泛型集合（存 `object`，有装箱开销），且都不支持直接修改中间元素 |
 | 2026-12-09 | `study_20261209` | **哈希表 `Hashtable`**：键值对结构，靠 key 访问 value——`Add`（键不能重复、值可重复）/ `Remove`（只能按键删）/ `Clear`、索引器 `ht[key]` 读写（key 存在即改值，不存在则新增）、`Contains` / `ContainsKey` / `ContainsValue`、`Count`；4 种遍历方式：`Keys`、`Values`、`DictionaryEntry`、`IDictionaryEnumerator`（`MoveNext` / `Key` / `Value`）。遍历顺序不确定（哈希桶序） |
-| 2026-12-10 | `study_20261210` | **泛型 `Generics`**：泛型类 `TestClass<T>` / 多类型参数 `TestClass2<T,U>`、泛型接口 `ITestInterface<T>` 及实现、泛型方法（`TestMethod<T>(T)` / 无参 / 作为返回值）、泛型类中的泛型方法 `TestClass4<T>.TestMethod<U>`、`default(T)` 取类型默认值；并用自定义 `ArrayList<T>` 说明泛型如何避免装箱拆箱、提升性能与类型安全 |
+| 2026-12-10 | `study_20261210` | **泛型 `Generics`**：泛型类 `TestClass<T>` / 多类型参数 `TestClass2<T,U>`、泛型接口 `ITestInterface<T>` 及实现、泛型方法（`TestMethod<T>(T)` / 无参 / 作为返回值）、泛型类中的泛型方法 `TestClass4<T>.TestMethod<U>`、`default(T)` 取类型默认值；并用自定义 `ArrayList<T>` 说明泛型如何避免装箱拆箱、提升性能与类型安全。**练习**：用 `typeof(T) == typeof(int)` 判断类型并输出各类型字节数（`sizeof`） |
 
 > 注：`Program.cs` 里已经学过的小节用 `#region` 分段、以注释保留，方便日后回看当时的理解。
 

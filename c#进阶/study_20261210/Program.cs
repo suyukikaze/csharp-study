@@ -62,7 +62,7 @@ namespace study_20261210
         public T Vaule;
         public void TestMethod<U>(U value)
         {
-            
+
             Console.WriteLine($"Value: {value}");
         }
     }
@@ -86,6 +86,32 @@ namespace study_20261210
 
     class Program
     {
+
+        //练习题
+        static String judge<T>()
+        {
+            if (typeof(T) == typeof(int))
+            {
+                return String.Format("整形，{0}字节", sizeof(int));
+            }
+
+            else if (typeof(T) == typeof(String))
+            {
+                return String.Format("字符串，{0}字节", "?");
+            }
+
+            else if (typeof(T) == typeof(float))
+            {
+                return String.Format("单精度浮点数，{0}字节", sizeof(float));
+            }
+
+            else if (typeof(T) == typeof(double))
+            {
+                return String.Format("双精度浮点数，{0}字节", sizeof(double));
+            }
+
+            return "其他类型";
+        }
         static void Main(String[] args)
         {
             TestClass<int> t = new TestClass<int>();
@@ -107,6 +133,13 @@ namespace study_20261210
             TestClass4<int> tt2 = new TestClass4<int>();
             tt2.TestMethod<String>("Hello, Generics!");
             tt2.TestMethod<float>(1.2f);
+
+            Console.WriteLine("练习题--------------------------------------------------------");
+            Console.WriteLine(judge<int>());
+            Console.WriteLine(judge<String>());
+            Console.WriteLine(judge<float>());
+            Console.WriteLine(judge<double>());
+            Console.WriteLine(judge<object>());
         }
     }
 }
